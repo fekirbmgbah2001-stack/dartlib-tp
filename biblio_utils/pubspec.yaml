@@ -1,0 +1,11 @@
+name: biblio_utils
+description: Utilitaires de médiathèque en Dart (pénalités de retard, validation ISBN-13 et génération de codes).
+version: 1.0.0
+repository: https://github.com/fekirbmgbah2001-stack/dartlib-tp
+
+environment:
+  sdk: ^3.5.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0

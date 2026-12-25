@@ -1,0 +1,7 @@
+[
+  {"type": "livre", "code": "DOC-0001", "titre": "Dart pas à pas", "annee": 2020, "auteur": "Auteur A", "nbPages": 320, "genre": "informatique"},
+  {"type": "livre", "code": "DOC-0002", "titre": "Le Royaume imaginaire", "annee": 1998, "auteur": "Auteur B", "nbPages": 210, "genre": "histoire"},
+  {"type": "livre", "code": "DOC-0003", "titre": "Voyage vers Mars", "annee": 2011, "auteur": "Auteur A", "nbPages": 180, "genre": "scienceFiction"},
+  {"type": "magazine", "code": "DOC-0004", "titre": "Revue Exemple", "annee": 2024, "numero": 12},
+  {"type": "dvd", "code": "DOC-0005", "titre": "Film fictif", "annee": 2015, "duree": 95}
+]
